@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0073-set-matrix-zeroes) |
+| [0169-majority-element](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0169-majority-element) |
 ## Math
 |  |
 | ------- |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0169-majority-element](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0169-majority-element) |
 ## Trie
 |  |
 | ------- |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0169-majority-element) |
 ## Binary Search
 |  |
 | ------- |
@@ -85,4 +88,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
