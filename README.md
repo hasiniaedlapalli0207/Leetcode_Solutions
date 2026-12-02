@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0048-rotate-image) |
+| [0069-sqrtx](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0069-sqrtx) |
 ## String
 |  |
 | ------- |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0069-sqrtx](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0069-sqrtx) |
 ## Matrix
 |  |
 | ------- |
@@ -53,4 +55,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0054-spiral-matrix) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
