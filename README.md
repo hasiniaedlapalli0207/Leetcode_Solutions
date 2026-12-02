@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0283-move-zeroes) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0485-max-consecutive-ones](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0485-max-consecutive-ones) |
 ## Trie
 |  |
 | ------- |
