@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1470-shuffle-the-array) |
 | [1572-matrix-diagonal-sum](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1732-find-the-highest-altitude](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1732-find-the-highest-altitude) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Trie
 |  |
 | ------- |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0283-move-zeroes) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Sorting
 |  |
 | ------- |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0054-spiral-matrix) |
 | [0867-transpose-matrix](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0867-transpose-matrix) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Newton's Method
 |  |
 | ------- |
