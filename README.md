@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0645-set-mismatch) |
 | [0724-find-pivot-index](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0724-find-pivot-index) |
+| [0867-transpose-matrix](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0867-transpose-matrix) |
 ## Trie
 |  |
 | ------- |
@@ -90,10 +91,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0073-set-matrix-zeroes) |
+| [0867-transpose-matrix](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0867-transpose-matrix) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0054-spiral-matrix) |
+| [0867-transpose-matrix](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0867-transpose-matrix) |
 ## Newton's Method
 |  |
 | ------- |
