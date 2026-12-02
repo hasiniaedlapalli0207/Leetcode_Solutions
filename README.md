@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0069-sqrtx) |
 | [0441-arranging-coins](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0441-arranging-coins) |
+| [1344-angle-between-hands-of-a-clock](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1344-angle-between-hands-of-a-clock) |
 ## String
 |  |
 | ------- |
