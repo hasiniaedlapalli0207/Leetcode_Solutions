@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0645-set-mismatch) |
 | [0724-find-pivot-index](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0867-transpose-matrix) |
+| [0875-koko-eating-bananas](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0875-koko-eating-bananas) |
 ## Trie
 |  |
 | ------- |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0441-arranging-coins](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0441-arranging-coins) |
+| [0875-koko-eating-bananas](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0875-koko-eating-bananas) |
 ## Matrix
 |  |
 | ------- |
