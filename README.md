@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0069-sqrtx) |
 | [0441-arranging-coins](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0441-arranging-coins) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1344-angle-between-hands-of-a-clock) |
+| [3959-check-good-integer](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/3959-check-good-integer) |
 ## String
 |  |
 | ------- |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0054-spiral-matrix) |
 | [0867-transpose-matrix](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0867-transpose-matrix) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
+| [3959-check-good-integer](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/3959-check-good-integer) |
 ## Newton's Method
 |  |
 | ------- |
