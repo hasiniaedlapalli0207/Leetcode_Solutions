@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [3120-count-the-number-of-special-characters-i](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/3120-count-the-number-of-special-characters-i) |
 ## Math
 |  |
 | ------- |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0242-valid-anagram) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [3120-count-the-number-of-special-characters-i](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/3120-count-the-number-of-special-characters-i) |
 ## Array
 |  |
 | ------- |
