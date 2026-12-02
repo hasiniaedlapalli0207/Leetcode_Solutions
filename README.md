@@ -100,4 +100,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0169-majority-element) |
+## Database
+|  |
+| ------- |
+| [0197-rising-temperature](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0197-rising-temperature) |
 <!---LeetCode Topics End-->
