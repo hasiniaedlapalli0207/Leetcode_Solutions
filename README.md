@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0645-set-mismatch) |
+| [0682-baseball-game](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0739-daily-temperatures) |
 | [0867-transpose-matrix](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0867-transpose-matrix) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0054-spiral-matrix) |
+| [0682-baseball-game](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0682-baseball-game) |
 | [0867-transpose-matrix](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0867-transpose-matrix) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3959-check-good-integer](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/3959-check-good-integer) |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0071-simplify-path) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0496-next-greater-element-i](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0739-daily-temperatures) |
 | [1544-make-the-string-great](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1544-make-the-string-great) |
 ## Monotonic Stack
