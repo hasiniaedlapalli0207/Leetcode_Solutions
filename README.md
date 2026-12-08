@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0242-valid-anagram) |
+| [1544-make-the-string-great](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1544-make-the-string-great) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/3120-count-the-number-of-special-characters-i) |
 ## Array
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0496-next-greater-element-i](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0739-daily-temperatures) |
+| [1544-make-the-string-great](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1544-make-the-string-great) |
 ## Monotonic Stack
 |  |
 | ------- |
