@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0242-valid-anagram) |
+| [0402-remove-k-digits](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0402-remove-k-digits) |
 | [0844-backspace-string-compare](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1544-make-the-string-great) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0071-simplify-path) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0402-remove-k-digits](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0739-daily-temperatures) |
@@ -203,10 +205,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0020-valid-parentheses) |
+## Greedy
+|  |
+| ------- |
+| [0402-remove-k-digits](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0402-remove-k-digits) |
 <!---LeetCode Topics End-->
