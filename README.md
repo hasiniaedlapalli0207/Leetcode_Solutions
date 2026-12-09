@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0242-valid-anagram) |
 | [0844-backspace-string-compare](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1544-make-the-string-great) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/3120-count-the-number-of-special-characters-i) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/hasiniaedlapalli0207/Leetcode_Solutions/tree/master/1544-make-the-string-great) |
 ## Monotonic Stack
 |  |
